@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>            
+    <header>
+        <h2> Lista de Tareas con JavaScript <span>- Programación II, Sección 1</span></h2>
+    </header>
+    <main>
+        <section class="s-form">
+            <div class="texto">
+                <div class="addtitle">
+                    <h2> Agregar </h2>
+                </div>
+                <span>Tarea </span>
+            </div>
+            <form id="task-form">
+                <div class="agregar">
+                    <label for="task-input">Tarea</label>
+                    <input type="text" id="task-input" placeholder="Ingrese una tarea">
+                </div>
+                <div class="agregar">
+                    <label for="task-date">Fecha Límite</label>
+                    <input type="date" id="task-date">
+                </div>
+
+                <button type="submit">AGREGAR</button>
+            </form>
+        </section>
+
+        <section class="s-list">
+            <div class="texto">
+                <div class="addtitle">
+                    <h2> Lista de Tareas </h2>
+                </div>
+                <span>Pendientes</span>
+            </div>
+            <ul id="task-list"></ul>
+        </section>
+    </main>
+    <footer>
+        <div class="datos">
+            <h4> Integrantes</h4>
+            <h5> Andreina Bengochea, C.I: 32.223.239</h5>
+        </div>
+        <div class="datos fecha">
+            <h4> Fecha de Entrega</h4>
+            <h5> 11/11/2026</h5>
+        </div>
+
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
